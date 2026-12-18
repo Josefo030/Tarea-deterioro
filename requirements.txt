@@ -1,0 +1,5 @@
+streamlit
+Pillow
+openai
+pandas
+fpdf2
